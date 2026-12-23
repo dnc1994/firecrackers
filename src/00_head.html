@@ -50,6 +50,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .card b{color:#ffb35c}
 .card kbd{font-family:inherit;padding:1px 6px;border-radius:5px;background:rgba(255,246,224,.9);color:#5a1a12;font-size:12px;font-weight:700}
 .go{display:block;width:100%;padding:12px;margin-top:12px;border:none;border-radius:10px;background:#c8282e;color:#fff3dc;font-size:16px;letter-spacing:4px;font-family:inherit}
+.repo-link{color:#b99c7c;font-size:13px;text-decoration:none;border-bottom:1px dashed currentColor}.repo-link:hover,.repo-link:focus-visible{color:#ffcf7a;border-bottom-style:solid}
 .go.sub{background:transparent;border:1px solid #5a3a2a;color:#b99c7c;font-size:13px;letter-spacing:1px;padding:8px}
 #list{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;font-size:13.5px;margin:10px 0}
 #list div{padding:5px 0;border-bottom:1px solid #3a2a2a}
@@ -81,6 +82,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
     <p class="desk"><kbd>WASD</kbd> 走　点一下画面后<kbd>鼠标</kbd>转头<br><kbd>空格</kbd>/<kbd>左键</kbd> 🔥 点、扔（按住蓄力）<br><kbd>Q</kbd>/<kbd>右键</kbd> 👇 放、插、丢<br><kbd>E</kbd> ✋ 拿、扣<br><kbd>滚轮</kbd> 或炮上标的<kbd>数字</kbd> 换炮　<kbd>Esc</kbd> 放开鼠标</p>
     <p style="font-size:12.5px;color:#b99c7c">准星下面会一直写着现在能按什么。</p>
     <button class="go" id="go" disabled style="opacity:.6">正在布置院子……</button>
+    <p style="text-align:center;margin:12px 0 0"><a class="repo-link" href="https://github.com/dnc1994/firecrackers" target="_blank" rel="noopener">GitHub ↗</a></p>
   </div></div>
   <div id="panel"><div class="card"><h1>玩出的花样</h1><p style="font-size:12.5px;color:#b99c7c" id="psub"></p><div id="list"></div><button class="go" id="close">继 续</button><button class="go sub" id="reset">清空记录，从头再来</button></div></div>
 </div>
